@@ -1,0 +1,16 @@
+# Supabase CLI config (only the parts this project needs).
+project_id = "student-task-system"
+
+# The functions verify the user's JWT themselves (see _shared/utils.ts),
+# which works with both the new publishable/secret keys and the legacy keys.
+[functions.create-task]
+verify_jwt = false
+
+[functions.toggle-task]
+verify_jwt = false
+
+[functions.delete-task]
+verify_jwt = false
+
+[functions.update-task]
+verify_jwt = false
